@@ -1,159 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Іванчин ПП-21з | Екзамен</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Іванчин ПП-21з</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;900&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <style>
-        /* Градієнтний фон */
-        body {
-            background: linear-gradient(135deg, #000000 0%, #100630 50%, #052a6e 100%);
-            font-family: 'Roboto', sans-serif;
-            color: #fff;
-        }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
 
-        /* Стилі заголовків (Шрифт з тінню) */
-        h1.main-title {
-            font-family: 'Orbitron', sans-serif;
-            font-size: 3rem;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            margin: 40px 0;
-            text-shadow: 0 0 10px rgba(0, 195, 255, 0.7), 4px 4px 0px rgba(0,0,0,0.5); 
-        }
+<style>
+    body {
+        font-family: 'Roboto Condensed', sans-serif;
+        background: linear-gradient(25deg, #1d76d0, #ffffff);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
 
-        h2.section-title {
-            font-family: 'Orbitron', sans-serif;
-            margin-bottom: 20px;
-            color: #a8c5ff;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
-        }
+    header {
+        background: linear-gradient(#0d42a6, #5a6982);
+        color: #fff;
+        padding: 30px 0;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        margin-bottom: 30px;
+    }
 
-        /* Оформлення блоків (Рамка, Тінь, Кути) */
-        .element {
-            border: 2px solid rgba(0, 195, 255, 0.3);
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
-            overflow: hidden;
-            background: rgba(255, 255, 255, 0.05); 
-            backdrop-filter: blur(5px);
-            margin-bottom: 30px;
-            padding: 15px;
-        }
+    header h1 {
+        text-shadow: 6px 6px 10px rgba(0,0,0,1);
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin: 0;
+    }
 
-        /* Стилізація таблиці */
-        .custom-table {
-            margin-bottom: 0;
-            color: #e0e0e0;
-        }
-        .custom-table thead {
-            background: linear-gradient(90deg, #0f2027, #2c5364);
-            font-family: 'Orbitron', sans-serif;
-        }
-        .custom-table th, .custom-table td {
-            border-color: #2c3e50;
-            padding: 15px;
-        }
+    .styled-block {
+        background: #fff;
+        border: 2px solid #021629;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+        padding: 20px;
+        height: 100%;
+        overflow: hidden;
+        text-align: center;
+    }
 
-        /* Футер */
-        footer {
-            margin-top: auto; 
-            text-align: center;
-            padding: 20px;
-            background: rgba(0, 0, 0, 0.6);
-            font-size: 0.9rem;
-        }
-        footer a {
-            color: #00c3ff;
-            text-decoration: none;
-        }
-        footer a:hover {
-            color: #fff;
-            text-decoration: underline;
-        }
-    </style>
+    .styled-block h5 {
+        color: #0d42a6;
+        font-weight: 700;
+        margin-bottom: 15px;
+        border-bottom: 2px solid #b8bcdd;
+        padding-bottom: 10px;
+        text-align: center;
+    }
+
+    iframe {
+        width: 100%;
+        border: none;
+        border-radius: 10px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    footer {
+        background: #1f1f1f;
+        color: #ccc;
+        padding: 20px 0;
+        text-align: center;
+        border-top: 3px dotted #c7e4e9;
+    }
+
+    footer a {
+        color: #9ecbff;
+        text-decoration: none;
+    }
+    footer a:hover {
+        color: #fff;
+        text-decoration: underline;
+    }
+</style>
 </head>
-<body class="d-flex flex-column min-vh-100">
 
-    <div class="container text-center flex-grow-1">
+<body>
+
+<header class="text-center">
+    <h1>Новинки Samsung</h1>
+</header>
+
+<main class="container mb-5">
+
+    <div class="row g-4 mb-4">
         
-        <h1 class="main-title">Новинки Samsung</h1>
-
-        <div class="row justify-content-center">
-            
-            <div class="col-lg-10">
-                <h2 class="section-title">Характеристики</h2>
-                <div class="element">
-                    <table class="table custom-table table-hover">
-                        <thead>
-                            <tr>
-                                <th>Пристрій</th>
-                                <th>Процесор</th>
-                                <th>Камера</th>
-                                <th>Ціна</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Galaxy S26 Ultra</td>
-                                <td>Snapdragon 8 Gen 5</td>
-                                <td>320 MP</td>
-                                <td>$1399</td>
-                            </tr>
-                            <tr>
-                                <td>Galaxy Z Fold 7</td>
-                                <td>Exynos 3400</td>
-                                <td>50 MP Under</td>
-                                <td>$1899</td>
-                            </tr>
-                            <tr>
-                                <td>Galaxy Tab S10</td>
-                                <td>Snapdragon 8 Gen 4</td>
-                                <td>13 MP Dual</td>
-                                <td>$999</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+        <div class="col-md-6">
+            <div class="styled-block">
+                <h5>Філософія та цілі</h5>
+                <p>
+                    Samsung дотримується простої філософії бізнесу: використовувати людські та технологічні ресурси компанії для створення товарів і послуг неперевершеної якості. 
+                </p>
+                <p>
+                    Нова ера Galaxy AI змінює уявлення про те, як мобільний пристрій може допомагати у повсякденному житті, забезпечуючи новий рівень продуктивності та креативності.
+                </p>
             </div>
+        </div>
 
-            <div class="col-md-6">
-                <h2 class="section-title">Огляд</h2>
-                <div class="element">
-                    <div class="ratio ratio-16x9">
-                        <iframe src="https://www.youtube.com/embed/NG6fneeQJ5A?si=TGXbxeX9ou0wG4Fy" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                </div>
+        <div class="col-md-6">
+            <div class="styled-block">
+                <h5>Характеристики</h5>
+                <table class="table table-bordered table-striped text-center mb-0">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Модель</th>
+                            <th>Екран</th>
+                            <th>Ціна</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Galaxy S26</td>
+                            <td>6.2"</td>
+                            <td>$999</td>
+                        </tr>
+                        <tr>
+                            <td>Galaxy S26 Ultra</td>
+                            <td>6.8"</td>
+                            <td>$1399</td>
+                        </tr>
+                        <tr>
+                            <td>Galaxy Z Fold 7</td>
+                            <td>7.6"</td>
+                            <td>$1899</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-
-            <div class="col-md-6">
-                <h2 class="section-title">Магазин</h2>
-                <div class="element">
-                    <div class="ratio ratio-16x9">
-                        <iframe 
-                            src="https://maps.google.com/maps?q=вул.+Кульпарківська,+226А,+Львів&t=&z=13&ie=UTF8&iwloc=&output=embed" 
-                            style="border:0;" 
-                            allowfullscreen="" 
-                            loading="lazy">
-                        </iframe>
-                    </div>
-                </div>
-            </div>
-
         </div>
     </div>
 
-    <footer>
-        <p>© <a href="https://drive.google.com/drive/u/1/folders/1Fi8lNNNkpYs86MnP7SKbCzb4fQLk56aZ" target="_blank">Іванчин Катерина, Група ПП-21з</a></p>
-    </footer>
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="styled-block">
+                <h5>Відео</h5>
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/NG6fneeQJ5A?si=TGXbxeX9ou0wG4Fy" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
 
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="row">
+        <div class="col-12">
+            <div class="styled-block">
+                <h5>Магазин: вул. Кульпарківська, 226А</h5>
+                <iframe height="350" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2574.696740662261!2d23.97446547683938!3d49.81065533321589!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae770a31165d5%3A0x6b14242698045b85!2z0LLRg9C70LjRhtGPINCa0YPQu9GM0L_QsNGA0LrRltCy0YHRjNC60LAsIDIyNtCQLCDQm9GM0LLRltCyLCDQm9GM0LLRltCy0YHRjNC60LAg0L7QsdC70LDRgdGC0YwsIDc5MDAw!5e0!3m2!1suk!2sua!4v1704845000000!5m2!1suk!2sua" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
 
+</main>
+
+<footer>
+    © <a href="https://drive.google.com/drive/u/1/folders/1Fi8lNNNkpYs86MnP7SKbCzb4fQLk56aZ" target="_blank">Іванчин Катерина, Група ПП-21з</a>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
